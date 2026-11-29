@@ -1,0 +1,8 @@
+
+InterfaceAlias               Interface Address ServerAddresses                                                         
+                             Index     Family                                                                          
+--------------               --------- ------- ---------------                                                         
+Ethernet0                            8 IPv4    {192.168.114.2}                                                         
+Loopback Pseudo-Interface 1          1 IPv4    {}                                                                      
+
+

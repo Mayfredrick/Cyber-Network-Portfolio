@@ -1,0 +1,98 @@
+PS C:\Users\dogos> nslookup
+Default Server:  UnKnown
+Address:  192.168.114.2
+
+> set debug
+> google.com
+Server:  UnKnown
+Address:  192.168.114.2
+
+------------
+Got answer:
+    HEADER:
+        opcode = QUERY, id = 2, rcode = NOERROR
+        header flags:  response, auth. answer
+        questions = 1,  answers = 1,  authority records = 0,  additional = 0
+
+    QUESTIONS:
+        google.com.localdomain, type = A, class = IN
+    ANSWERS:
+    ->  google.com.localdomain
+        internet address = 142.250.31.138
+        ttl = 5 (5 secs)
+
+------------
+------------
+Got answer:
+    HEADER:
+        opcode = QUERY, id = 3, rcode = NXDOMAIN
+        header flags:  response, want recursion, recursion avail.
+        questions = 1,  answers = 0,  authority records = 1,  additional = 0
+
+    QUESTIONS:
+        google.com.localdomain, type = AAAA, class = IN
+    AUTHORITY RECORDS:
+    ->  (root)
+        ttl = 5 (5 secs)
+        primary name server = a.root-servers.net
+        responsible mail addr = nstld.verisign-grs.com
+        serial  = 2026112900
+        refresh = 1800 (30 mins)
+        retry   = 900 (15 mins)
+        expire  = 604800 (7 days)
+        default TTL = 86400 (1 day)
+
+------------
+Name:    google.com.localdomain
+Address:  142.250.31.138
+
+> ^L
+Unrecognized command: ♀
+> ^D
+Unrecognized command: ♦
+>
+PS C:\Users\dogos>
+PS C:\Users\dogos>
+PS C:\Users\dogos> nslookup
+Default Server:  UnKnown
+Address:  192.168.114.2
+
+> set debug
+> google.com > debug.txt
+------------
+Got answer:
+    HEADER:
+        opcode = QUERY, id = 2, rcode = NOERROR
+        header flags:  response, auth. answer
+        questions = 1,  answers = 1,  authority records = 0,  additional = 0
+
+    QUESTIONS:
+        google.com.localdomain, type = A, class = IN
+    ANSWERS:
+    ->  google.com.localdomain
+        internet address = 142.250.31.113
+        ttl = 5 (5 secs)
+
+------------
+------------
+Got answer:
+    HEADER:
+        opcode = QUERY, id = 3, rcode = NXDOMAIN
+        header flags:  response, want recursion, recursion avail.
+        questions = 1,  answers = 0,  authority records = 1,  additional = 0
+
+    QUESTIONS:
+        google.com.localdomain, type = AAAA, class = IN
+    AUTHORITY RECORDS:
+    ->  (root)
+        ttl = 5 (5 secs)
+        primary name server = a.root-servers.net
+        responsible mail addr = nstld.verisign-grs.com
+        serial  = 2026112900
+        refresh = 1800 (30 mins)
+        retry   = 900 (15 mins)
+        expire  = 604800 (7 days)
+        default TTL = 86400 (1 day)
+
+------------
+>

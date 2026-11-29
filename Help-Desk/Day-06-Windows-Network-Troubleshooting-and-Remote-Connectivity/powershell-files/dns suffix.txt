@@ -1,0 +1,7 @@
+
+InterfaceAlias              ConnetionSpecificSuffix SuffixSearchList
+--------------              ----------------------- ----------------
+Ethernet0                                           {}              
+Loopback Pseudo-Interface 1                         {}              
+
+

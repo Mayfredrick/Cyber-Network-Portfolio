@@ -1,0 +1,7 @@
+PS C:\Users\dogos> Get-DnsClient
+
+InterfaceAlias               Interface ConnectionSpecificSuffix ConnectionSpecificSuffix RegisterThisConn UseSuffixWhen
+                             Index                              SearchList               ectionsAddress   Registering
+--------------               --------- ------------------------ ------------------------ ---------------- -------------
+Ethernet0                            8 localdomain              {}                       True             False
+Loopback Pseudo-Interface 1          1                          {}                       True             False

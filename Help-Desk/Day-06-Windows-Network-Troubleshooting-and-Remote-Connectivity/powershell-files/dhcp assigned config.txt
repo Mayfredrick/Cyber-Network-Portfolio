@@ -1,0 +1,9 @@
+PS C:\Users\dogos> Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "IPEnabled=True" |
+>> Select-Object Description, DHCPEnabled, DHCPServer, DNSDomain, DNSDomainSuffixSearchOrder
+
+
+Description                : Intel(R) 82574L Gigabit Network Connection
+DHCPEnabled                : True
+DHCPServer                 : 192.168.114.253
+DNSDomain                  : localdomain
+DNSDomainSuffixSearchOrder : {}
