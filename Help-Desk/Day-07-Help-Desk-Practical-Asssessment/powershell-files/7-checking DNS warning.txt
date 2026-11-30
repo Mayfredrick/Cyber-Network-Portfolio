@@ -1,0 +1,24 @@
+PS C:\Users\dogos> Get-WinEvent -FilterHashtable @{
+>>     LogName = 'System'
+>>     ProviderName = 'Microsoft-Windows-DNS-Client'
+>>     Id = 1014
+>> } -MaxEvents 3 | Format-List TimeCreated, Id, LevelDisplayName, Message
+
+
+TimeCreated      : 11/30/2026 8:10:44 AM
+Id               : 1014
+LevelDisplayName : Warning
+Message          : Name resolution for the name wpad timed out after none of the configured DNS servers responded.
+                   Client PID 2308.
+
+TimeCreated      : 11/26/2026 4:49:21 PM
+Id               : 1014
+LevelDisplayName : Warning
+Message          : Name resolution for the name wpad timed out after none of the configured DNS servers responded.
+                   Client PID 2324.
+
+TimeCreated      : 11/26/2026 7:18:12 AM
+Id               : 1014
+LevelDisplayName : Warning
+Message          : Name resolution for the name wpad timed out after none of the configured DNS servers responded.
+                   Client PID 2296.

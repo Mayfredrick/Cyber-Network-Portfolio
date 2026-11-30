@@ -1,0 +1,61 @@
+Get-NetTCPConnection -State Established |
+Select-Object LocalAddress, LocalPort, RemoteAddress, RemotePort, State -First 15
+
+
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 63112
+RemoteAddress : 52.110.16.36
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 58349
+RemoteAddress : 40.104.46.50
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 58348
+RemoteAddress : 52.110.16.30
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 56723
+RemoteAddress : 52.110.16.8
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 56722
+RemoteAddress : 52.110.16.21
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 56713
+RemoteAddress : 192.168.114.25
+RemotePort    : 1514
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 54217
+RemoteAddress : 52.96.165.178
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 53913
+RemoteAddress : 172.183.7.192
+RemotePort    : 443
+State         : Established
+
+LocalAddress  : 192.168.114.11
+LocalPort     : 49672
+RemoteAddress : 172.183.7.192
+RemotePort    : 443
+State         : Established
+
+
+

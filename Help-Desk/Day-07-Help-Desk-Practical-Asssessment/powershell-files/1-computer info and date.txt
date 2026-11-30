@@ -1,0 +1,11 @@
+PS C:\Users\dogos> Get-ComputerInfo |
+>> Select-Object CsName, WindowsProductName, WindowsVersion, OsBuildNumber
+
+CsName     WindowsProductName                WindowsVersion OsBuildNumber
+------     ------------------                -------------- -------------
+WIN-11-PC1 Windows 10 Pro N for Workstations 2009           26300
+
+
+PS C:\Users\dogos> Get-Date
+
+Monday, November 30, 2026 9:56:56 AM

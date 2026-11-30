@@ -1,0 +1,13 @@
+
+PS C:\Users\dogos> netsh winhttp show proxy
+>> Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings' |
+>> Select-Object AutoDetect, AutoConfigURL, ProxyEnable, ProxyServer
+
+Current WinHTTP proxy settings:
+
+    Direct access (no proxy server).
+
+
+AutoDetect AutoConfigURL ProxyEnable ProxyServer
+---------- ------------- ----------- -----------
+                                   0

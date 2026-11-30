@@ -1,0 +1,21 @@
+Timestamp                  CounterSamples
+---------                  --------------
+11/30/2026 10:24:09 AM     \\win-11-pc1\processor(_total)\% processor time :
+                           1.25842360500762
+
+                           \\win-11-pc1\physicaldisk(_total)\% disk time :
+                           0.3072601499623
+
+
+11/30/2026 10:24:11 AM     \\win-11-pc1\processor(_total)\% processor time :
+                           3.21521476180902
+
+                           \\win-11-pc1\physicaldisk(_total)\% disk time :
+                           0.282323782389794
+
+
+11/30/2026 10:24:14 AM     \\win-11-pc1\processor(_total)\% processor time :
+                           4.55563452836171
+
+                           \\win-11-pc1\physicaldisk(_total)\% disk time :
+                           0.269200243874165

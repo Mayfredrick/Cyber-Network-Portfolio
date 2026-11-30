@@ -1,0 +1,21 @@
+PS C:\Users\dogos> Get-WinEvent -FilterHashtable @{
+>>     LogName = 'System'
+>>     StartTime = (Get-Date).AddDays(-1)
+>> } | Where-Object {
+>>     $_.ProviderName -match 'Tcpip|DNS|Dhcp|Netwtw|NlaSvc'
+>> } | Select-Object TimeCreated, ProviderName, Id, LevelDisplayName -First 15
+
+TimeCreated           ProviderName                       Id LevelDisplayName
+-----------           ------------                       -- ----------------
+11/30/2026 8:10:44 AM Microsoft-Windows-DNS-Client     1014 Warning
+11/30/2026 8:10:35 AM Microsoft-Windows-DHCPv6-Client 51046 Information
+11/30/2026 8:10:35 AM Microsoft-Windows-Dhcp-Client   50036 Information
+11/30/2026 8:10:35 AM Microsoft-Windows-Dhcp-Client   50103 Information
+11/30/2026 8:10:35 AM Microsoft-Windows-Dhcp-Client   50036 Information
+11/30/2026 8:10:13 AM Microsoft-Windows-Dhcp-Client   50037 Information
+11/30/2026 8:10:13 AM Microsoft-Windows-DHCPv6-Client 51057 Information
+11/30/2026 8:10:13 AM Microsoft-Windows-DHCPv6-Client 51047 Information
+11/30/2026 8:10:13 AM Microsoft-Windows-Dhcp-Client   50106 Information
+11/30/2026 8:10:13 AM Microsoft-Windows-Dhcp-Client   50105 Information
+11/30/2026 8:10:13 AM Microsoft-Windows-Dhcp-Client   50104 Information
+

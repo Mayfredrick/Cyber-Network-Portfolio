@@ -1,0 +1,6 @@
+PS C:\Users\dogos> Get-CimInstance Win32_OperatingSystem |
+>> Select-Object TotalVisibleMemorySize, FreePhysicalMemory
+
+TotalVisibleMemorySize FreePhysicalMemory
+---------------------- ------------------
+               4193044            1506248
