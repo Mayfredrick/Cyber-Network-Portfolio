@@ -1,0 +1,8 @@
+PS C:\Users\dogos> Get-DnsClient | Format-Table InterfaceAlias, ConnectionSpecificSuffix, RegisterThisConnectionsAddress, UseSuffixWhenRegistering -AutoSize
+>>
+>>
+
+InterfaceAlias              ConnectionSpecificSuffix RegisterThisConnectionsAddress UseSuffixWhenRegistering
+--------------              ------------------------ ------------------------------ ------------------------
+Ethernet0                   localdomain                                        True                    False
+Loopback Pseudo-Interface 1                                                    True                    False

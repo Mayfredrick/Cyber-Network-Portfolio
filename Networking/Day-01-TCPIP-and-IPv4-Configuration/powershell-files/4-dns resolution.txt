@@ -1,0 +1,35 @@
+
+Name                                           Type   TTL   Section    IPAddress                                
+----                                           ----   ---   -------    ---------                                
+microsoft.com                                  AAAA   5     Answer     2603:1061:14:71::1                       
+microsoft.com                                  A      5     Answer     150.171.109.72                           
+
+Name      : microsoft.com
+QueryType : NS
+TTL       : 5
+Section   : Authority
+NameHost  : ns1-39.azure-dns.com
+
+
+Name      : microsoft.com
+QueryType : NS
+TTL       : 5
+Section   : Authority
+NameHost  : ns2-39.azure-dns.net
+
+
+Name      : microsoft.com
+QueryType : NS
+TTL       : 5
+Section   : Authority
+NameHost  : ns4-39.azure-dns.info
+
+
+Name      : microsoft.com
+QueryType : NS
+TTL       : 5
+Section   : Authority
+NameHost  : ns3-39.azure-dns.org
+
+
+
