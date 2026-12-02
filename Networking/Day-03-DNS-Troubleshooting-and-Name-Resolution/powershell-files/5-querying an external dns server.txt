@@ -1,0 +1,7 @@
+PS C:\Users\dogos> nslookup microsoft.com 8.8.8.8
+Server:  dns.google
+Address:  8.8.8.8
+
+Name:    microsoft.com
+Addresses:  2603:1061:14:75::1
+          150.171.109.74

@@ -1,0 +1,7 @@
+PS C:\Users\dogos> Get-DnsClientGlobalSetting
+
+
+UseSuffixSearchList : False
+SuffixSearchList    : {}
+UseDevolution       : True
+DevolutionLevel     : 0

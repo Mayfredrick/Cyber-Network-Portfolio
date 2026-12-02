@@ -1,0 +1,63 @@
+------------
+Got answer:
+    HEADER:
+	opcode = QUERY, id = 1, rcode = NXDOMAIN
+	header flags:  response, want recursion, recursion avail.
+	questions = 1,  answers = 0,  authority records = 1,  additional = 0
+
+    QUESTIONS:
+	2.114.168.192.in-addr.arpa, type = PTR, class = IN
+    AUTHORITY RECORDS:
+    ->  168.192.IN-ADDR.ARPA
+	ttl = 5 (5 secs)
+	primary name server = 168.192.IN-ADDR.ARPA
+	responsible mail addr = (root)
+	serial  = 0
+	refresh = 28800 (8 hours)
+	retry   = 7200 (2 hours)
+	expire  = 604800 (7 days)
+	default TTL = 86400 (1 day)
+
+------------
+Server:  UnKnown
+Address:  192.168.114.2
+
+------------
+Got answer:
+    HEADER:
+	opcode = QUERY, id = 2, rcode = NOERROR
+	header flags:  response, auth. answer
+	questions = 1,  answers = 1,  authority records = 0,  additional = 0
+
+    QUESTIONS:
+	microsoft.com.localdomain, type = A, class = IN
+    ANSWERS:
+    ->  microsoft.com.localdomain
+	internet address = 150.171.109.74
+	ttl = 5 (5 secs)
+
+------------
+------------
+Got answer:
+    HEADER:
+	opcode = QUERY, id = 3, rcode = NXDOMAIN
+	header flags:  response, want recursion, recursion avail.
+	questions = 1,  answers = 0,  authority records = 1,  additional = 0
+
+    QUESTIONS:
+	microsoft.com.localdomain, type = AAAA, class = IN
+    AUTHORITY RECORDS:
+    ->  (root)
+	ttl = 5 (5 secs)
+	primary name server = a.root-servers.net
+	responsible mail addr = nstld.verisign-grs.com
+	serial  = 2026120200
+	refresh = 1800 (30 mins)
+	retry   = 900 (15 mins)
+	expire  = 604800 (7 days)
+	default TTL = 86400 (1 day)
+
+------------
+Name:    microsoft.com.localdomain
+Address:  150.171.109.74
+

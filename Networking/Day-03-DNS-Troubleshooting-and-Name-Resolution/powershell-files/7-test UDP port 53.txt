@@ -1,0 +1,7 @@
+PS C:\Users\dogos> Test-NetConnection 192.168.114.2 -Port 53 -InformationLevel Detailed
+
+                                                                                                                        ComputerName            : 192.168.114.2                                                                                 RemoteAddress           : 192.168.114.2                                                                                 RemotePort              : 53                                                                                            NameResolutionResults   : 192.168.114.2                                                                                 MatchingIPsecRules      :                                                                                               NetworkIsolationContext : Internet
+InterfaceAlias          : Ethernet0
+SourceAddress           : 192.168.114.11
+NetRoute (NextHop)      : 0.0.0.0
+TcpTestSucceeded        : True

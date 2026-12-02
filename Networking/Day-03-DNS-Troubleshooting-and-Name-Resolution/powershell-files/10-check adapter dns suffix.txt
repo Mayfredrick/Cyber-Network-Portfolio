@@ -1,0 +1,7 @@
+PS C:\Users\dogos> Get-DnsClient -InterfaceAlias "Ethernet0" |
+>> Format-List InterfaceAlias, ConnectionSpecificSuffix, UseSuffixWhenRegistering
+
+
+InterfaceAlias           : Ethernet0
+ConnectionSpecificSuffix : localdomain
+UseSuffixWhenRegistering : False
