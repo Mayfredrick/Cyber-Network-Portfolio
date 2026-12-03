@@ -1,0 +1,7 @@
+S C:\WINDOWS\system32> Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "IPENabled=True" |
+>> Select-Object Description, DHCPEnabled, DHCPLeaseObtained, DHCPLeaseExpires
+
+Description                                DHCPEnabled DHCPLeaseObtained     DHCPLeaseExpires
+-----------                                ----------- -----------------     ----------------
+Intel(R) 82574L Gigabit Network Connection        True 12/3/2026 10:29:08 AM 12/3/2026 10:59:08 AM
+

@@ -1,0 +1,6 @@
+PS C:\WINDOWS\system32> Get-NetIpAddress -InterfaceAlias "Ethernet0" -AddressFamily IPv4 |
+>> Select-Object IPAddress, PreffixLength, PrefixOrigin, SuffixOrigin
+
+IPAddress      PreffixLength PrefixOrigin SuffixOrigin
+---------      ------------- ------------ ------------
+192.168.114.11                       Dhcp         Dhcp

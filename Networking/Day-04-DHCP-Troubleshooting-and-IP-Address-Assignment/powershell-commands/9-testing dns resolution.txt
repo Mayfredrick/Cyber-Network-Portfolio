@@ -1,0 +1,6 @@
+PS C:\WINDOWS\system32> nslookup microsoft.com
+Server:  UnKnown
+Address:  192.168.114.2
+
+Name:    microsoft.com.localdomain
+Address:  150.171.109.74

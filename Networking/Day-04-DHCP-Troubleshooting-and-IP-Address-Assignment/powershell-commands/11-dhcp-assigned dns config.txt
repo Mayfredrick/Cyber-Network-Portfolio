@@ -1,0 +1,8 @@
+PS C:\WINDOWS\system32> Get-DnsClient -InterfaceAlias "Ethernet0" |
+>> Select-Object InterfaceAlias, ConnectionSpecificSuffix, UseSuffixWhenRegistering
+
+InterfaceAlias ConnectionSpecificSuffix UseSuffixWhenRegistering
+-------------- ------------------------ ------------------------
+Ethernet0      localdomain                                 False
+
+
