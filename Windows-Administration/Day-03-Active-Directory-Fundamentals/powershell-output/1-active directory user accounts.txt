@@ -1,0 +1,81 @@
+PS C:\Users\Administrator> Get-ADUser -Filter * -Properties Department |
+>> Select-Object Name, SamAccountName, Enabled, Department, DistinguishedName > users.txt
+
+Name              : Administrator
+SamAccountName    : Administrator
+Enabled           : True
+Department        : 
+DistinguishedName : CN=Administrator,CN=Users,DC=homelab,DC=local
+
+Name              : Guest
+SamAccountName    : Guest
+Enabled           : False
+Department        : 
+DistinguishedName : CN=Guest,CN=Users,DC=homelab,DC=local
+
+Name              : maytech
+SamAccountName    : maytech
+Enabled           : True
+Department        : 
+DistinguishedName : CN=maytech,CN=Users,DC=homelab,DC=local
+
+Name              : krbtgt
+SamAccountName    : krbtgt
+Enabled           : False
+Department        : 
+DistinguishedName : CN=krbtgt,CN=Users,DC=homelab,DC=local
+
+Name              : John Admin
+SamAccountName    : john.admin
+Enabled           : True
+Department        : 
+DistinguishedName : CN=John Admin,OU=IT,DC=homelab,DC=local
+
+Name              : Sarah Brown
+SamAccountName    : sarah.brown
+Enabled           : True
+Department        : 
+DistinguishedName : CN=Sarah Brown,OU=HR,DC=homelab,DC=local
+
+Name              : David Miller
+SamAccountName    : david.miller
+Enabled           : True
+Department        : 
+DistinguishedName : CN=David Miller,OU=Finance,DC=homelab,DC=local
+
+Name              : Lisa Wilson
+SamAccountName    : lisa.wilson
+Enabled           : True
+Department        : 
+DistinguishedName : CN=Lisa Wilson,OU=Sales,DC=homelab,DC=local
+
+Name              : Alice Smith
+SamAccountName    : Alice Smith
+Enabled           : False
+Department        : 
+DistinguishedName : CN=Alice Smith,CN=Users,DC=homelab,DC=local
+
+Name              : Alice Smith '
+SamAccountName    : Alice Smith '
+Enabled           : False
+Department        : 
+DistinguishedName : CN=Alice Smith ',CN=Users,DC=homelab,DC=local
+
+Name              : Alice Smith
+SamAccountName    : alice.smith
+Enabled           : True
+Department        : 
+DistinguishedName : CN=Alice Smith,OU=IT,DC=homelab,DC=local
+
+Name              : Bob Johnson
+SamAccountName    : bob.johnson
+Enabled           : True
+Department        : 
+DistinguishedName : CN=Bob Johnson,OU=IT,DC=homelab,DC=local
+
+Name              : Carol Davis
+SamAccountName    : carol.davis
+Enabled           : True
+Department        : 
+DistinguishedName : CN=Carol Davis,OU=IT,DC=homelab,DC=local
+
