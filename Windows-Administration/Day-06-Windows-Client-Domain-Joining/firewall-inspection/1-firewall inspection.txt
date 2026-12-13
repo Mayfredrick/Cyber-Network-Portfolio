@@ -1,0 +1,38 @@
+
+DisplayName : Remote Service Management (RPC-EPMAP)
+Enabled     : False
+Profile     : Domain
+Direction   : Inbound
+Action      : Allow
+PS C:\WINDOWS\system32> Get-NetFirewallRule -DisplayGroup "Remote Service Management" |
+>> Select-Object DisplayName, Enabled, Profile, Direction, Action
+
+DisplayName : Remote Service Management (RPC)
+Enabled     : False
+Profile     : Private, Public
+Direction   : Inbound
+Action      : Allow
+
+DisplayName : Remote Service Management (RPC-EPMAP)
+Enabled     : False
+Profile     : Private, Public
+Direction   : Inbound
+Action      : Allow
+
+DisplayName : Remote Service Management (NP-In)
+Enabled     : False
+Profile     : Domain
+Direction   : Inbound
+Action      : Allow
+
+DisplayName : Remote Service Management (RPC)
+Enabled     : False
+Profile     : Domain
+Direction   : Inbound
+Action      : Allow
+
+DisplayName : Remote Service Management (NP-In)
+Enabled     : False
+Profile     : Private, Public
+Direction   : Inbound
+Action      : Allow
