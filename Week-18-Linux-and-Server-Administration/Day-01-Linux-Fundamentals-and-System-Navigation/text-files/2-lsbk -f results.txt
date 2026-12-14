@@ -1,0 +1,4 @@
+/home/dogo
+dogo
+/bin/bash
+/home/dogo/.local/bin:/home/dogo/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin:/home/dogo/.local/bin:/home/dogo/bin:/scripts
